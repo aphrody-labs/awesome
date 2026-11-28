@@ -1,6 +1,6 @@
 # Awesome Aphrody Labs
 
-> 76 curated upstreams.
+> 80 curated upstreams.
 
 ## agent-infra (4)
 
@@ -54,6 +54,13 @@
 - [storytold/craft-libs](https://github.com/storytold/craft-libs) — Craft shared creative engine primitives
 - [storytold/craft-anything](https://github.com/storytold/craft-anything) — Craft universal app architecture & canvas tooling
 - [storytold/craft-i18n](https://github.com/storytold/craft-i18n) — Craft BCP-47 / ICU i18n formatting & catalogs
+
+## gpui-ecosystem (4)
+
+- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) — 21k+ star Rust GPUI component library (formerly gpui-component)
+- [longbridge/nsh](https://github.com/longbridge/nsh) — Native Shell UI framework for iOS, Android, macOS, Windows, Linux, Web
+- [gpui-ce/gpui-ce](https://github.com/gpui-ce/gpui-ce) — GPUI Community Edition fork with community fixes & PRs
+- [remorses/gpuix](https://github.com/remorses/gpuix) — Bun & Node.js bindings for Zed GPUI with React/Solid
 
 ## runtime-net (8)
 

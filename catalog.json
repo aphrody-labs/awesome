@@ -1,5 +1,5 @@
 {
-  "count": 76,
+  "count": 80,
   "upstreams": [
     {
       "repo": "gfx-rs/wgpu",
@@ -380,6 +380,26 @@
       "repo": "0xPlaygrounds/rig",
       "category": "agent-infra",
       "role": "Modular LLM applications & tool-calling in Rust"
+    },
+    {
+      "repo": "longbridge/gpui-kit",
+      "category": "gpui-ecosystem",
+      "role": "21k+ star Rust GPUI component library (formerly gpui-component)"
+    },
+    {
+      "repo": "longbridge/nsh",
+      "category": "gpui-ecosystem",
+      "role": "Native Shell UI framework for iOS, Android, macOS, Windows, Linux, Web"
+    },
+    {
+      "repo": "gpui-ce/gpui-ce",
+      "category": "gpui-ecosystem",
+      "role": "GPUI Community Edition fork with community fixes & PRs"
+    },
+    {
+      "repo": "remorses/gpuix",
+      "category": "gpui-ecosystem",
+      "role": "Bun & Node.js bindings for Zed GPUI with React/Solid"
     }
   ]
 }
