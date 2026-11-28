@@ -1,5 +1,5 @@
 {
-  "count": 102,
+  "count": 110,
   "upstreams": [
     {
       "repo": "gfx-rs/wgpu",
@@ -510,6 +510,46 @@
       "repo": "vercel-labs/vgpu",
       "category": "awc-wasm",
       "role": "Vercel virtual/native WebGPU exploration"
+    },
+    {
+      "repo": "NationalSecurityAgency/ghidra",
+      "category": "re-decompile",
+      "role": "Headless & GUI SRE decompiler (P-Code/SLEIGH/x86/ARM/MIPS/RISC-V)"
+    },
+    {
+      "repo": "rizinorg/rizin",
+      "category": "re-decompile",
+      "role": "Fast C/Rust-scriptable reverse engineering & binary analysis framework"
+    },
+    {
+      "repo": "capstone-engine/capstone",
+      "category": "re-decompile",
+      "role": "Multi-arch disassembler (x86/x64/ARM/AArch64/MIPS/RISC-V)"
+    },
+    {
+      "repo": "unicorn-engine/unicorn",
+      "category": "re-decompile",
+      "role": "CPU emulator framework for differential execution oracles"
+    },
+    {
+      "repo": "libretro/RetroArch",
+      "category": "re-decompile",
+      "role": "Reference multi-system libretro frontend & hardware/core specs"
+    },
+    {
+      "repo": "m4b/goblin",
+      "category": "re-decompile",
+      "role": "Pure-Rust ELF/PE/Mach-O/archive parser"
+    },
+    {
+      "repo": "icedland/iced",
+      "category": "re-decompile",
+      "role": "Fast zero-dep Rust x86/x64 disassembler & encoder"
+    },
+    {
+      "repo": "gimli-rs/object",
+      "category": "re-decompile",
+      "role": "Unified Rust object file reader/writer (ELF/PE/Mach-O/Wasm/DWARF)"
     }
   ]
 }

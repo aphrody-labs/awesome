@@ -1,6 +1,6 @@
 # Awesome Aphrody Labs
 
-> 102 curated upstreams.
+> 110 curated upstreams.
 
 ## agent-infra (4)
 
@@ -82,6 +82,17 @@
 - [longbridge/nsh](https://github.com/longbridge/nsh) — Native Shell UI framework for iOS, Android, macOS, Windows, Linux, Web
 - [gpui-ce/gpui-ce](https://github.com/gpui-ce/gpui-ce) — GPUI Community Edition fork with community fixes & PRs
 - [remorses/gpuix](https://github.com/remorses/gpuix) — Bun & Node.js bindings for Zed GPUI with React/Solid
+
+## re-decompile (8)
+
+- [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) — Headless & GUI SRE decompiler (P-Code/SLEIGH/x86/ARM/MIPS/RISC-V)
+- [rizinorg/rizin](https://github.com/rizinorg/rizin) — Fast C/Rust-scriptable reverse engineering & binary analysis framework
+- [capstone-engine/capstone](https://github.com/capstone-engine/capstone) — Multi-arch disassembler (x86/x64/ARM/AArch64/MIPS/RISC-V)
+- [unicorn-engine/unicorn](https://github.com/unicorn-engine/unicorn) — CPU emulator framework for differential execution oracles
+- [libretro/RetroArch](https://github.com/libretro/RetroArch) — Reference multi-system libretro frontend & hardware/core specs
+- [m4b/goblin](https://github.com/m4b/goblin) — Pure-Rust ELF/PE/Mach-O/archive parser
+- [icedland/iced](https://github.com/icedland/iced) — Fast zero-dep Rust x86/x64 disassembler & encoder
+- [gimli-rs/object](https://github.com/gimli-rs/object) — Unified Rust object file reader/writer (ELF/PE/Mach-O/Wasm/DWARF)
 
 ## runtime-net (8)
 
