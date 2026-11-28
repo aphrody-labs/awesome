@@ -1,6 +1,6 @@
 # Awesome Aphrody Labs
 
-> 80 curated upstreams.
+> 87 curated upstreams.
 
 ## agent-infra (4)
 
@@ -96,6 +96,16 @@
 - [WebAssembly/spec](https://github.com/WebAssembly/spec) — Official WebAssembly core, SIMD128, GC & JSPI spec
 - [gpuweb/gpuweb](https://github.com/gpuweb/gpuweb) — Official W3C WebGPU & WGSL specification
 - [whatwg/html](https://github.com/whatwg/html) — Official WHATWG HTML Living Standard
+
+## wayland-compositor (7)
+
+- [niri-wm/niri](https://github.com/niri-wm/niri) — Scrollable-tiling Wayland compositor in Rust on Smithay
+- [Smithay/smithay](https://github.com/Smithay/smithay) — Rust Wayland compositor toolkit (DRM/KMS, Vulkan/GBM, XWayland)
+- [pop-os/cosmic-comp](https://github.com/pop-os/cosmic-comp) — COSMIC Rust Wayland compositor (pinned study: 0681eaf6)
+- [Smithay/wayland-rs](https://github.com/Smithay/wayland-rs) — Pure-Rust Wayland client/server protocol & scanner
+- [ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope) — Micro-compositor for gaming (FSR/HDR/VRR/SteamOS session mode)
+- [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) — Dynamic tiling Wayland compositor & IPC/plugin architecture reference
+- [hyprwm/hyprland-protocols](https://github.com/hyprwm/hyprland-protocols) — Official Hyprland Wayland XML protocol extensions
 
 ## web-ui (8)
 

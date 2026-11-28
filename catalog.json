@@ -1,5 +1,5 @@
 {
-  "count": 80,
+  "count": 87,
   "upstreams": [
     {
       "repo": "gfx-rs/wgpu",
@@ -400,6 +400,41 @@
       "repo": "remorses/gpuix",
       "category": "gpui-ecosystem",
       "role": "Bun & Node.js bindings for Zed GPUI with React/Solid"
+    },
+    {
+      "repo": "niri-wm/niri",
+      "category": "wayland-compositor",
+      "role": "Scrollable-tiling Wayland compositor in Rust on Smithay"
+    },
+    {
+      "repo": "Smithay/smithay",
+      "category": "wayland-compositor",
+      "role": "Rust Wayland compositor toolkit (DRM/KMS, Vulkan/GBM, XWayland)"
+    },
+    {
+      "repo": "pop-os/cosmic-comp",
+      "category": "wayland-compositor",
+      "role": "COSMIC Rust Wayland compositor (pinned study: 0681eaf6)"
+    },
+    {
+      "repo": "Smithay/wayland-rs",
+      "category": "wayland-compositor",
+      "role": "Pure-Rust Wayland client/server protocol & scanner"
+    },
+    {
+      "repo": "ValveSoftware/gamescope",
+      "category": "wayland-compositor",
+      "role": "Micro-compositor for gaming (FSR/HDR/VRR/SteamOS session mode)"
+    },
+    {
+      "repo": "hyprwm/Hyprland",
+      "category": "wayland-compositor",
+      "role": "Dynamic tiling Wayland compositor & IPC/plugin architecture reference"
+    },
+    {
+      "repo": "hyprwm/hyprland-protocols",
+      "category": "wayland-compositor",
+      "role": "Official Hyprland Wayland XML protocol extensions"
     }
   ]
 }
