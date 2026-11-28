@@ -1,6 +1,6 @@
 # Awesome Aphrody Labs
 
-> 87 curated upstreams.
+> 92 curated upstreams.
 
 ## agent-infra (4)
 
@@ -20,6 +20,14 @@
 - [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) — Desktop GUI automation for autonomous agents
 - [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) — Parallel git worktree orchestration
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri) — Tauri v3 native webview/OS shell architecture
+
+## awc-wasm (5)
+
+- [bytecodealliance/wasm-tools](https://github.com/bytecodealliance/wasm-tools) — Rust WebAssembly binary/text/component tools
+- [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen) — WebAssembly compiler & optimizer infrastructure (wasm-opt)
+- [WebAssembly/wabt](https://github.com/WebAssembly/wabt) — WebAssembly Binary Toolkit (wat2wasm, wasm2wat, wasm-decompile)
+- [WebAssembly/component-model](https://github.com/WebAssembly/component-model) — Official Wasm Component Model & WIT specification
+- [bytecodealliance/jco](https://github.com/bytecodealliance/jco) — JS/Bun WebAssembly Component Model toolchain
 
 ## design-agents (4)
 

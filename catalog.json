@@ -1,5 +1,5 @@
 {
-  "count": 87,
+  "count": 92,
   "upstreams": [
     {
       "repo": "gfx-rs/wgpu",
@@ -435,6 +435,31 @@
       "repo": "hyprwm/hyprland-protocols",
       "category": "wayland-compositor",
       "role": "Official Hyprland Wayland XML protocol extensions"
+    },
+    {
+      "repo": "bytecodealliance/wasm-tools",
+      "category": "awc-wasm",
+      "role": "Rust WebAssembly binary/text/component tools"
+    },
+    {
+      "repo": "WebAssembly/binaryen",
+      "category": "awc-wasm",
+      "role": "WebAssembly compiler & optimizer infrastructure (wasm-opt)"
+    },
+    {
+      "repo": "WebAssembly/wabt",
+      "category": "awc-wasm",
+      "role": "WebAssembly Binary Toolkit (wat2wasm, wasm2wat, wasm-decompile)"
+    },
+    {
+      "repo": "WebAssembly/component-model",
+      "category": "awc-wasm",
+      "role": "Official Wasm Component Model & WIT specification"
+    },
+    {
+      "repo": "bytecodealliance/jco",
+      "category": "awc-wasm",
+      "role": "JS/Bun WebAssembly Component Model toolchain"
     }
   ]
 }
