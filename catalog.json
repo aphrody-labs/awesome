@@ -1,5 +1,5 @@
 {
-  "count": 110,
+  "count": 116,
   "upstreams": [
     {
       "repo": "gfx-rs/wgpu",
@@ -550,6 +550,36 @@
       "repo": "gimli-rs/object",
       "category": "re-decompile",
       "role": "Unified Rust object file reader/writer (ELF/PE/Mach-O/Wasm/DWARF)"
+    },
+    {
+      "repo": "google/magika",
+      "category": "ingest-agent",
+      "role": "Google AI/byte-level file type detection"
+    },
+    {
+      "repo": "coderamp-labs/gitingest",
+      "category": "ingest-agent",
+      "role": "Turn any git repository into an LLM-ready digest"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "category": "ingest-agent",
+      "role": "Autonomous local/uncensored coding & research agent"
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "category": "ingest-agent",
+      "role": "Comprehensive agent hooks, skills & harness patterns"
+    },
+    {
+      "repo": "tree-sitter/tree-sitter",
+      "category": "ingest-agent",
+      "role": "Incremental multi-language AST parser generator"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "category": "ingest-agent",
+      "role": "Open-source autonomous multi-channel agent runtime"
     }
   ]
 }

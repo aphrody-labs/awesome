@@ -1,6 +1,6 @@
 # Awesome Aphrody Labs
 
-> 110 curated upstreams.
+> 116 curated upstreams.
 
 ## agent-infra (4)
 
@@ -82,6 +82,15 @@
 - [longbridge/nsh](https://github.com/longbridge/nsh) — Native Shell UI framework for iOS, Android, macOS, Windows, Linux, Web
 - [gpui-ce/gpui-ce](https://github.com/gpui-ce/gpui-ce) — GPUI Community Edition fork with community fixes & PRs
 - [remorses/gpuix](https://github.com/remorses/gpuix) — Bun & Node.js bindings for Zed GPUI with React/Solid
+
+## ingest-agent (6)
+
+- [google/magika](https://github.com/google/magika) — Google AI/byte-level file type detection
+- [coderamp-labs/gitingest](https://github.com/coderamp-labs/gitingest) — Turn any git repository into an LLM-ready digest
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — Autonomous local/uncensored coding & research agent
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — Comprehensive agent hooks, skills & harness patterns
+- [tree-sitter/tree-sitter](https://github.com/tree-sitter/tree-sitter) — Incremental multi-language AST parser generator
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) — Open-source autonomous multi-channel agent runtime
 
 ## re-decompile (8)
 
