@@ -1,6 +1,6 @@
 # Awesome Aphrody Labs
 
-> 159 curated upstreams.
+> 168 curated upstreams.
 
 ## agent-infra (4)
 
@@ -67,6 +67,18 @@
 - [WebAssembly/WASI](https://github.com/WebAssembly/WASI) — WebAssembly System Interface (WASI 0.2/0.3)
 - [WebAssembly/wasi-webgpu](https://github.com/WebAssembly/wasi-webgpu) — WASI WebGPU 0.3 RC GPU compute/graphics proposal
 - [vercel-labs/vgpu](https://github.com/vercel-labs/vgpu) — Vercel virtual/native WebGPU exploration
+
+## cross-build (9)
+
+- [PyO3/pyo3](https://github.com/PyO3/pyo3) — Rust bindings for Python (zero-copy native extensions)
+- [PyO3/maturin](https://github.com/PyO3/maturin) — Build and publish Rust/PyO3 Python wheels
+- [cross-rs/cross](https://github.com/cross-rs/cross) — Zero-setup cross compilation for Rust targets
+- [axodotdev/cargo-dist](https://github.com/axodotdev/cargo-dist) — Shippable binary release/installer builder for Rust
+- [rust-cross/cargo-xwin](https://github.com/rust-cross/cargo-xwin) — Cross-compile Rust to Windows MSVC from Linux/WSL
+- [rust-cross/cargo-zigbuild](https://github.com/rust-cross/cargo-zigbuild) — Cross-compile Rust using Zig as C/C++ linker
+- [mozilla/sccache](https://github.com/mozilla/sccache) — Shared compilation cache for Rust/C/C++ (local + R2/S3)
+- [vercel/turborepo](https://github.com/vercel/turborepo) — Incremental monorepo build scheduler & remote cache
+- [bazelbuild/bazel](https://github.com/bazelbuild/bazel) — Hermetic multi-language DAG build system
 
 ## design-agents (4)
 

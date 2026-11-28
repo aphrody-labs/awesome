@@ -1,5 +1,5 @@
 {
-  "count": 159,
+  "count": 168,
   "upstreams": [
     {
       "repo": "gfx-rs/wgpu",
@@ -795,6 +795,51 @@
       "repo": "ViceVerse-cz/Serein",
       "category": "rust-apps-ui",
       "role": "Tiny, Performant & 100% Native client for Discord made in Rust"
+    },
+    {
+      "repo": "PyO3/pyo3",
+      "category": "cross-build",
+      "role": "Rust bindings for Python (zero-copy native extensions)"
+    },
+    {
+      "repo": "PyO3/maturin",
+      "category": "cross-build",
+      "role": "Build and publish Rust/PyO3 Python wheels"
+    },
+    {
+      "repo": "cross-rs/cross",
+      "category": "cross-build",
+      "role": "Zero-setup cross compilation for Rust targets"
+    },
+    {
+      "repo": "axodotdev/cargo-dist",
+      "category": "cross-build",
+      "role": "Shippable binary release/installer builder for Rust"
+    },
+    {
+      "repo": "rust-cross/cargo-xwin",
+      "category": "cross-build",
+      "role": "Cross-compile Rust to Windows MSVC from Linux/WSL"
+    },
+    {
+      "repo": "rust-cross/cargo-zigbuild",
+      "category": "cross-build",
+      "role": "Cross-compile Rust using Zig as C/C++ linker"
+    },
+    {
+      "repo": "mozilla/sccache",
+      "category": "cross-build",
+      "role": "Shared compilation cache for Rust/C/C++ (local + R2/S3)"
+    },
+    {
+      "repo": "vercel/turborepo",
+      "category": "cross-build",
+      "role": "Incremental monorepo build scheduler & remote cache"
+    },
+    {
+      "repo": "bazelbuild/bazel",
+      "category": "cross-build",
+      "role": "Hermetic multi-language DAG build system"
     }
   ]
 }
