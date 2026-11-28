@@ -1,5 +1,5 @@
 {
-  "count": 72,
+  "count": 76,
   "upstreams": [
     {
       "repo": "gfx-rs/wgpu",
@@ -360,6 +360,26 @@
       "repo": "tauri-apps/tauri",
       "category": "aui-unified",
       "role": "Tauri v3 native webview/OS shell architecture"
+    },
+    {
+      "repo": "rtk-ai/rtk",
+      "category": "agent-infra",
+      "role": "Single Rust binary CLI proxy reducing LLM token consumption 60-90%"
+    },
+    {
+      "repo": "xerj-org/xerj",
+      "category": "agent-infra",
+      "role": "Single Rust binary AI search engine & MCP server for code, docs, logs"
+    },
+    {
+      "repo": "agentgateway/agentgateway",
+      "category": "agent-infra",
+      "role": "Rust agentic proxy for AI agents and MCP servers"
+    },
+    {
+      "repo": "0xPlaygrounds/rig",
+      "category": "agent-infra",
+      "role": "Modular LLM applications & tool-calling in Rust"
     }
   ]
 }

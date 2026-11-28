@@ -1,6 +1,13 @@
 # Awesome Aphrody Labs
 
-> 72 curated upstreams.
+> 76 curated upstreams.
+
+## agent-infra (4)
+
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk) — Single Rust binary CLI proxy reducing LLM token consumption 60-90%
+- [xerj-org/xerj](https://github.com/xerj-org/xerj) — Single Rust binary AI search engine & MCP server for code, docs, logs
+- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) — Rust agentic proxy for AI agents and MCP servers
+- [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig) — Modular LLM applications & tool-calling in Rust
 
 ## aui-unified (9)
 
