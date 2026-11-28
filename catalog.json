@@ -1,0 +1,320 @@
+{
+  "count": 63,
+  "upstreams": [
+    {
+      "repo": "gfx-rs/wgpu",
+      "category": "gpu-ui",
+      "role": "WebGPU + Naga WGSL compiler & Vulkan/Metal/DX12/WebGPU HAL"
+    },
+    {
+      "repo": "emilk/egui",
+      "category": "gpu-ui",
+      "role": "Immediate-mode Rust GUI + AccessKit accessibility"
+    },
+    {
+      "repo": "iced-rs/iced",
+      "category": "gpu-ui",
+      "role": "Elm-architecture Rust GUI runtime"
+    },
+    {
+      "repo": "pop-os/libcosmic",
+      "category": "gpu-ui",
+      "role": "Pop!_OS COSMIC desktop UI toolkit over iced"
+    },
+    {
+      "repo": "pop-os/cosmic-text",
+      "category": "gpu-ui",
+      "role": "Pure-Rust HarfBuzz/swash multi-script text shaping & layout"
+    },
+    {
+      "repo": "pop-os/cosmic-epoch",
+      "category": "gpu-ui",
+      "role": "Pop!_OS COSMIC Wayland desktop environment"
+    },
+    {
+      "repo": "rust-windowing/winit",
+      "category": "gpu-ui",
+      "role": "Cross-platform Wayland/X11/Win32/macOS/Web windowing"
+    },
+    {
+      "repo": "DioxusLabs/blitz",
+      "category": "gpu-ui",
+      "role": "Native Rust HTML/CSS renderer (Stylo + Taffy + Vello/wgpu)"
+    },
+    {
+      "repo": "DioxusLabs/dioxus",
+      "category": "gpu-ui",
+      "role": "Fullstack Rust RSX UI framework (Web/Wasm/Desktop/SSR)"
+    },
+    {
+      "repo": "zed-industries/zed",
+      "category": "gpu-ui",
+      "role": "GPUI GPU-accelerated Rust UI framework + Rope/SumTree"
+    },
+    {
+      "repo": "bevyengine/bevy",
+      "category": "gpu-ui",
+      "role": "Modular Rust ECS & 3D/2D WebGPU renderer"
+    },
+    {
+      "repo": "storytold/craft-libs",
+      "category": "gpu-ui",
+      "role": "Craft shared creative engine primitives"
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "category": "gpu-ui",
+      "role": "Craft universal app architecture & canvas tooling"
+    },
+    {
+      "repo": "storytold/craft-i18n",
+      "category": "gpu-ui",
+      "role": "Craft BCP-47 / ICU i18n formatting & catalogs"
+    },
+    {
+      "repo": "mui/base-ui",
+      "category": "web-ui",
+      "role": "Unstyled WAI-ARIA React primitives (@base-ui/react)"
+    },
+    {
+      "repo": "shadcn-ui/ui",
+      "category": "web-ui",
+      "role": "Composable Tailwind + Base UI component registry"
+    },
+    {
+      "repo": "tailwindlabs/tailwindcss",
+      "category": "web-ui",
+      "role": "Tailwind CSS v4 Oxide engine (@theme, OKLCH, light-dark)"
+    },
+    {
+      "repo": "meta/astryx",
+      "category": "web-ui",
+      "role": "Astryx design system & semantic themes"
+    },
+    {
+      "repo": "cloudflare/kumo",
+      "category": "web-ui",
+      "role": "Cloudflare Kumo UI component & token system"
+    },
+    {
+      "repo": "withastro/astro",
+      "category": "web-ui",
+      "role": "Islands architecture & zero-JS-by-default SSR"
+    },
+    {
+      "repo": "vercel/next.js",
+      "category": "web-ui",
+      "role": "Fullstack React SSR/RSC reference semantics"
+    },
+    {
+      "repo": "facebook/react",
+      "category": "web-ui",
+      "role": "React 19 concurrent renderer & server streams"
+    },
+    {
+      "repo": "vercel-labs/json-render",
+      "category": "design-agents",
+      "role": "Vercel Labs schema-constrained Generative JSON UI"
+    },
+    {
+      "repo": "ag-ui-protocol/ag-ui",
+      "category": "design-agents",
+      "role": "Agent-User Interaction (AG-UI) SSE/streaming protocol"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "category": "design-agents",
+      "role": "Impeccable design craft & anti-slop rules"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "design-agents",
+      "role": "UI/UX Pro Max palettes, typography, and UX rules"
+    },
+    {
+      "repo": "oven-sh/bun",
+      "category": "runtime-net",
+      "role": "Bun pure-Rust crates (0 JSC/WebKit) + Bun 1.4+ TS runtime"
+    },
+    {
+      "repo": "cloudflare/kitesurf",
+      "category": "runtime-net",
+      "role": "Cloudflare Kitesurf edge/browser systems research"
+    },
+    {
+      "repo": "cloudflare/quiche",
+      "category": "runtime-net",
+      "role": "Cloudflare QUIC & HTTP/3 transport implementation"
+    },
+    {
+      "repo": "cloudflare/pingora",
+      "category": "runtime-net",
+      "role": "Cloudflare pure-Rust programmable HTTP/TLS proxy"
+    },
+    {
+      "repo": "tokio-rs/tokio",
+      "category": "runtime-net",
+      "role": "Async Rust work-stealing runtime & io_uring"
+    },
+    {
+      "repo": "tokio-rs/axum",
+      "category": "runtime-net",
+      "role": "Ergonomic Tower-native HTTP/REST router"
+    },
+    {
+      "repo": "hyperium/tonic",
+      "category": "runtime-net",
+      "role": "Pure-Rust HTTP/2 gRPC server & client"
+    },
+    {
+      "repo": "async-graphql/async-graphql",
+      "category": "runtime-net",
+      "role": "High-performance Rust GraphQL server"
+    },
+    {
+      "repo": "boa-dev/boa",
+      "category": "wasm-js",
+      "role": "Pure-Rust ECMAScript engine (0 C++/WebKit/V8)"
+    },
+    {
+      "repo": "bytecodealliance/wasmtime",
+      "category": "wasm-js",
+      "role": "Cranelift WebAssembly & WASI Preview 2 Component Model runtime"
+    },
+    {
+      "repo": "wasm-bindgen/wasm-bindgen",
+      "category": "wasm-js",
+      "role": "Rust <-> JS/WebAssembly zero-copy FFI & web-sys"
+    },
+    {
+      "repo": "drager/wasm-pack",
+      "category": "wasm-js",
+      "role": "Rust -> WebAssembly npm/Bun package builder"
+    },
+    {
+      "repo": "WebAssembly/spec",
+      "category": "wasm-js",
+      "role": "Official WebAssembly core, SIMD128, GC & JSPI spec"
+    },
+    {
+      "repo": "gpuweb/gpuweb",
+      "category": "wasm-js",
+      "role": "Official W3C WebGPU & WGSL specification"
+    },
+    {
+      "repo": "whatwg/html",
+      "category": "wasm-js",
+      "role": "Official WHATWG HTML Living Standard"
+    },
+    {
+      "repo": "google/zerocopy",
+      "category": "zerocopy-abi",
+      "role": "Sound compile-time zero-copy byte/struct transmutation"
+    },
+    {
+      "repo": "serde-rs/json",
+      "category": "zerocopy-abi",
+      "role": "Canonical Rust JSON serialization & zero-copy borrow"
+    },
+    {
+      "repo": "simd-lite/simd-json",
+      "category": "zerocopy-abi",
+      "role": "SIMD AVX2/NEON high-throughput Rust JSON parser"
+    },
+    {
+      "repo": "mozilla/cbindgen",
+      "category": "zerocopy-abi",
+      "role": "Automated C/C++ header generation from Rust extern C ABI"
+    },
+    {
+      "repo": "cloudflare/cloudflare-docs",
+      "category": "docs-provider",
+      "role": "Cloudflare Docs architecture, llms.txt & MDX standards"
+    },
+    {
+      "repo": "cloudflare/nimbus",
+      "category": "docs-provider",
+      "role": "Cloudflare Nimbus docs/web framework patterns"
+    },
+    {
+      "repo": "google/styleguide",
+      "category": "docs-provider",
+      "role": "Google C++/Rust/TS/Python/Go engineering styleguides"
+    },
+    {
+      "repo": "microsoft/markitdown",
+      "category": "docs-provider",
+      "role": "Document-to-Markdown conversion reference"
+    },
+    {
+      "repo": "microsoft/tsdoc",
+      "category": "docs-provider",
+      "role": "TSDoc standard for TypeScript API documentation"
+    },
+    {
+      "repo": "MicrosoftDocs/mcp",
+      "category": "docs-provider",
+      "role": "Microsoft Learn MCP documentation server"
+    },
+    {
+      "repo": "mdn/content",
+      "category": "docs-provider",
+      "role": "MDN Web Docs canonical W3C/HTML/CSS/WebGPU corpus"
+    },
+    {
+      "repo": "rust-lang/crates.io",
+      "category": "rust-depot",
+      "role": "Rust crates.io registry & sparse index"
+    },
+    {
+      "repo": "rust-lang/rustc-perf",
+      "category": "rust-depot",
+      "role": "Rust compiler & build performance benchmark suite"
+    },
+    {
+      "repo": "rust-lang/rust-repos",
+      "category": "rust-depot",
+      "role": "Official rust-lang repository inventory"
+    },
+    {
+      "repo": "rust-lang/rust-analyzer",
+      "category": "rust-depot",
+      "role": "Rust IDE language server & incremental HIR/MIR analysis"
+    },
+    {
+      "repo": "rust-lang/rustc-pr-tracking",
+      "category": "rust-depot",
+      "role": "Rust compiler PR & regression tracking"
+    },
+    {
+      "repo": "rust-lang/reference",
+      "category": "rust-depot",
+      "role": "The Rust Language Reference (Edition 2024)"
+    },
+    {
+      "repo": "rust-lang/cargo",
+      "category": "rust-depot",
+      "role": "Cargo package manager & resolver v3"
+    },
+    {
+      "repo": "rust-lang/gcc",
+      "category": "rust-depot",
+      "role": "rustc_codegen_gcc / libgccjit backend"
+    },
+    {
+      "repo": "rust-lang/rustup",
+      "category": "rust-depot",
+      "role": "Rust toolchain multiplexer"
+    },
+    {
+      "repo": "rust-lang/docs.rs",
+      "category": "rust-depot",
+      "role": "Rustdoc builder & docs.rs hosting architecture"
+    },
+    {
+      "repo": "google/ninja-to-soong",
+      "category": "rust-depot",
+      "role": "Google Ninja-to-Soong build graph converter"
+    }
+  ]
+}
