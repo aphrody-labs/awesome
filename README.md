@@ -1,6 +1,18 @@
 # Awesome Aphrody Labs
 
-> 63 curated Rust, Bun, GPUI, WebGPU, Docs-Provider, and Rust-Depot upstreams.
+> 72 curated upstreams.
+
+## aui-unified (9)
+
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) — Hallmark markdown/docs & generative UI patterns
+- [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) — Technical SEO & structured data audit rules
+- [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) — Google Stitch design-to-code agent skills
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Programmatic video/frame composition engine
+- [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) — FFmpeg media pipeline engineering rules
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) — Headless browser automation for autonomous agents
+- [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) — Desktop GUI automation for autonomous agents
+- [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) — Parallel git worktree orchestration
+- [tauri-apps/tauri](https://github.com/tauri-apps/tauri) — Tauri v3 native webview/OS shell architecture
 
 ## design-agents (4)
 

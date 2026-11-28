@@ -1,5 +1,5 @@
 {
-  "count": 63,
+  "count": 72,
   "upstreams": [
     {
       "repo": "gfx-rs/wgpu",
@@ -315,6 +315,51 @@
       "repo": "google/ninja-to-soong",
       "category": "rust-depot",
       "role": "Google Ninja-to-Soong build graph converter"
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "category": "aui-unified",
+      "role": "Hallmark markdown/docs & generative UI patterns"
+    },
+    {
+      "repo": "AgriciDaniel/claude-seo",
+      "category": "aui-unified",
+      "role": "Technical SEO & structured data audit rules"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "category": "aui-unified",
+      "role": "Google Stitch design-to-code agent skills"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "category": "aui-unified",
+      "role": "Programmatic video/frame composition engine"
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "category": "aui-unified",
+      "role": "FFmpeg media pipeline engineering rules"
+    },
+    {
+      "repo": "vercel-labs/agent-browser",
+      "category": "aui-unified",
+      "role": "Headless browser automation for autonomous agents"
+    },
+    {
+      "repo": "vercel-labs/agent-desktop",
+      "category": "aui-unified",
+      "role": "Desktop GUI automation for autonomous agents"
+    },
+    {
+      "repo": "max-sixty/worktrunk",
+      "category": "aui-unified",
+      "role": "Parallel git worktree orchestration"
+    },
+    {
+      "repo": "tauri-apps/tauri",
+      "category": "aui-unified",
+      "role": "Tauri v3 native webview/OS shell architecture"
     }
   ]
 }
