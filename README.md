@@ -1,6 +1,6 @@
 # Awesome Aphrody Labs
 
-> 92 curated upstreams.
+> 102 curated upstreams.
 
 ## agent-infra (4)
 
@@ -21,13 +21,26 @@
 - [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) — Parallel git worktree orchestration
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri) — Tauri v3 native webview/OS shell architecture
 
-## awc-wasm (5)
+## awc-lowlevel (7)
+
+- [anomalyco/rune](https://github.com/anomalyco/rune) — Rune high-performance runtime/agent stack
+- [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) — OpenCode Rune integration
+- [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat) — Tokio Topcoat crates & agent skills
+- [wild-linker/wild](https://github.com/wild-linker/wild) — Ultra-fast incremental Rust/ELF linker
+- [rui314/mold](https://github.com/rui314/mold) — Modern high-speed linker for C/C++/Rust
+- [cdisselkoen/llvm-ir](https://github.com/cdisselkoen/llvm-ir) — Pure-Rust LLVM IR parser & data structures
+- [mbasso/awesome-wasm](https://github.com/mbasso/awesome-wasm) — Curated WebAssembly ecosystem catalog
+
+## awc-wasm (8)
 
 - [bytecodealliance/wasm-tools](https://github.com/bytecodealliance/wasm-tools) — Rust WebAssembly binary/text/component tools
 - [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen) — WebAssembly compiler & optimizer infrastructure (wasm-opt)
 - [WebAssembly/wabt](https://github.com/WebAssembly/wabt) — WebAssembly Binary Toolkit (wat2wasm, wasm2wat, wasm-decompile)
 - [WebAssembly/component-model](https://github.com/WebAssembly/component-model) — Official Wasm Component Model & WIT specification
 - [bytecodealliance/jco](https://github.com/bytecodealliance/jco) — JS/Bun WebAssembly Component Model toolchain
+- [WebAssembly/WASI](https://github.com/WebAssembly/WASI) — WebAssembly System Interface (WASI 0.2/0.3)
+- [WebAssembly/wasi-webgpu](https://github.com/WebAssembly/wasi-webgpu) — WASI WebGPU 0.3 RC GPU compute/graphics proposal
+- [vercel-labs/vgpu](https://github.com/vercel-labs/vgpu) — Vercel virtual/native WebGPU exploration
 
 ## design-agents (4)
 

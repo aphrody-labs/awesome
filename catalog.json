@@ -1,5 +1,5 @@
 {
-  "count": 92,
+  "count": 102,
   "upstreams": [
     {
       "repo": "gfx-rs/wgpu",
@@ -460,6 +460,56 @@
       "repo": "bytecodealliance/jco",
       "category": "awc-wasm",
       "role": "JS/Bun WebAssembly Component Model toolchain"
+    },
+    {
+      "repo": "anomalyco/rune",
+      "category": "awc-lowlevel",
+      "role": "Rune high-performance runtime/agent stack"
+    },
+    {
+      "repo": "anomalyco/opencode-rune",
+      "category": "awc-lowlevel",
+      "role": "OpenCode Rune integration"
+    },
+    {
+      "repo": "tokio-rs/topcoat",
+      "category": "awc-lowlevel",
+      "role": "Tokio Topcoat crates & agent skills"
+    },
+    {
+      "repo": "wild-linker/wild",
+      "category": "awc-lowlevel",
+      "role": "Ultra-fast incremental Rust/ELF linker"
+    },
+    {
+      "repo": "rui314/mold",
+      "category": "awc-lowlevel",
+      "role": "Modern high-speed linker for C/C++/Rust"
+    },
+    {
+      "repo": "cdisselkoen/llvm-ir",
+      "category": "awc-lowlevel",
+      "role": "Pure-Rust LLVM IR parser & data structures"
+    },
+    {
+      "repo": "mbasso/awesome-wasm",
+      "category": "awc-lowlevel",
+      "role": "Curated WebAssembly ecosystem catalog"
+    },
+    {
+      "repo": "WebAssembly/WASI",
+      "category": "awc-wasm",
+      "role": "WebAssembly System Interface (WASI 0.2/0.3)"
+    },
+    {
+      "repo": "WebAssembly/wasi-webgpu",
+      "category": "awc-wasm",
+      "role": "WASI WebGPU 0.3 RC GPU compute/graphics proposal"
+    },
+    {
+      "repo": "vercel-labs/vgpu",
+      "category": "awc-wasm",
+      "role": "Vercel virtual/native WebGPU exploration"
     }
   ]
 }
