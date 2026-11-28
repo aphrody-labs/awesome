@@ -1,5 +1,5 @@
 {
-  "count": 116,
+  "count": 159,
   "upstreams": [
     {
       "repo": "gfx-rs/wgpu",
@@ -580,6 +580,221 @@
       "repo": "openclaw/openclaw",
       "category": "ingest-agent",
       "role": "Open-source autonomous multi-channel agent runtime"
+    },
+    {
+      "repo": "LoreanXavier/gravecord",
+      "category": "rust-apps-ui",
+      "role": "A native Discord client for Windows, written in Rust on GPUI, without Electron. Early development: a lot works, plenty i"
+    },
+    {
+      "repo": "grapedjuice/ytm-rs",
+      "category": "rust-apps-ui",
+      "role": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, "
+    },
+    {
+      "repo": "Qyzom/Antigravity-Manager-Rust",
+      "category": "agent-skills-tools",
+      "role": "Ultra-lightweight, zero-telemetry Antigravity Manager & API gateway (OpenAI & Claude protocols). Connect AI coding tools"
+    },
+    {
+      "repo": "zed-industries/awesome-gpui",
+      "category": "rust-apps-ui",
+      "role": "Awesome projects, built with or for GPUI!"
+    },
+    {
+      "repo": "AZProductions/awesome-egui",
+      "category": "rust-apps-ui",
+      "role": "A collection of egui libraries and programs for inspiration"
+    },
+    {
+      "repo": "mjmirza/app-store-compliance",
+      "category": "agent-skills-tools",
+      "role": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection "
+    },
+    {
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "category": "rust-os-infra",
+      "role": "The only downloader you need. \u4e0b\u8f7d\u5668\u7684\u96c6\u5927\u6210\u8005\u3002"
+    },
+    {
+      "repo": "Tracer-Cloud/opensre",
+      "category": "agent-skills-tools",
+      "role": "The open-source agent for CI/CD reliability."
+    },
+    {
+      "repo": "google-labs-code/design.md",
+      "category": "rust-apps-ui",
+      "role": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structure"
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "category": "agent-skills-tools",
+      "role": "CLI-Anything: Making ALL Software Agent-Native  -- CLI-Hub: https://clianything.cc/"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "category": "agent-skills-tools",
+      "role": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a gro"
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "category": "rust-apps-ui",
+      "role": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types."
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "category": "agent-skills-tools",
+      "role": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
+    },
+    {
+      "repo": "obra/superpowers",
+      "category": "agent-skills-tools",
+      "role": "An agentic skills framework & software development methodology that works."
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "category": "agent-skills-tools",
+      "role": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-repo"
+    },
+    {
+      "repo": "backnotprop/plannotator",
+      "category": "agent-skills-tools",
+      "role": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, an"
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "category": "agent-skills-tools",
+      "role": "Keep your coding agent up to date with the latest web best practices"
+    },
+    {
+      "repo": "n8n-io/nod",
+      "category": "agent-skills-tools",
+      "role": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websit"
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "category": "agent-skills-tools",
+      "role": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "category": "agent-skills-tools",
+      "role": "Chrome DevTools for coding agents"
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "category": "agent-skills-tools",
+      "role": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+    },
+    {
+      "repo": "milind-soni/OpenMausBot",
+      "category": "agent-skills-tools",
+      "role": "Open-source Grok Bot alternative with a virtual machine that bots can use"
+    },
+    {
+      "repo": "anthropics/skills",
+      "category": "agent-skills-tools",
+      "role": "Public repository for Agent Skills"
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "category": "agent-skills-tools",
+      "role": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it"
+    },
+    {
+      "repo": "Jakeschincariol/instagram-agent-skill",
+      "category": "agent-skills-tools",
+      "role": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a capti"
+    },
+    {
+      "repo": "yetone/magpie",
+      "category": "agent-skills-tools",
+      "role": "Pool every plan you pay for \u2014 Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more \u2014 and use them in any agent:"
+    },
+    {
+      "repo": "ruvnet/RuView",
+      "category": "rust-os-infra",
+      "role": "\u03c0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection"
+    },
+    {
+      "repo": "macro-inc/macro",
+      "category": "rust-os-infra",
+      "role": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM \u2014 @-linked together with shared"
+    },
+    {
+      "repo": "ModernRelay/omnigraph",
+      "category": "rust-os-infra",
+      "role": "Object-storage native graph database with branching and typed ontology"
+    },
+    {
+      "repo": "crmne/zapfast",
+      "category": "rust-os-infra",
+      "role": "ZapFast: a fast, native WhatsApp client in Rust and egui"
+    },
+    {
+      "repo": "Mesh-LLM/mesh-llm",
+      "category": "agent-skills-tools",
+      "role": "Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat."
+    },
+    {
+      "repo": "akitaonrails/ai-memory",
+      "category": "agent-skills-tools",
+      "role": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors"
+    },
+    {
+      "repo": "janhq/jan",
+      "category": "agent-skills-tools",
+      "role": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer."
+    },
+    {
+      "repo": "malisper/pgrust",
+      "category": "rust-os-infra",
+      "role": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse"
+    },
+    {
+      "repo": "pola-rs/polars",
+      "category": "rust-os-infra",
+      "role": "Extremely fast Query Engine for DataFrames, written in Rust"
+    },
+    {
+      "repo": "t8y2/dbx",
+      "category": "rust-os-infra",
+      "role": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB"
+    },
+    {
+      "repo": "juspay/hyperswitch",
+      "category": "rust-os-infra",
+      "role": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multipl"
+    },
+    {
+      "repo": "SaladDay/cc-switch-cli",
+      "category": "agent-skills-tools",
+      "role": "\u2b50\ufe0f A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI."
+    },
+    {
+      "repo": "rustdesk/rustdesk",
+      "category": "rust-os-infra",
+      "role": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer."
+    },
+    {
+      "repo": "perspective-dev/perspective",
+      "category": "rust-apps-ui",
+      "role": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets."
+    },
+    {
+      "repo": "martin-olivier/airgorah",
+      "category": "rust-os-infra",
+      "role": "A WiFi security auditing software"
+    },
+    {
+      "repo": "rustfs/rustfs",
+      "category": "rust-os-infra",
+      "role": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with"
+    },
+    {
+      "repo": "ViceVerse-cz/Serein",
+      "category": "rust-apps-ui",
+      "role": "Tiny, Performant & 100% Native client for Discord made in Rust"
     }
   ]
 }

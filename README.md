@@ -1,6 +1,6 @@
 # Awesome Aphrody Labs
 
-> 116 curated upstreams.
+> 159 curated upstreams.
 
 ## agent-infra (4)
 
@@ -8,6 +8,32 @@
 - [xerj-org/xerj](https://github.com/xerj-org/xerj) — Single Rust binary AI search engine & MCP server for code, docs, logs
 - [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) — Rust agentic proxy for AI agents and MCP servers
 - [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig) — Modular LLM applications & tool-calling in Rust
+
+## agent-skills-tools (23)
+
+- [Qyzom/Antigravity-Manager-Rust](https://github.com/Qyzom/Antigravity-Manager-Rust) — Ultra-lightweight, zero-telemetry Antigravity Manager & API gateway (OpenAI & Claude protocols). Connect AI coding tools
+- [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection 
+- [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) — The open-source agent for CI/CD reliability.
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — CLI-Anything: Making ALL Software Agent-Native  -- CLI-Hub: https://clianything.cc/
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a gro
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+- [obra/superpowers](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works.
+- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-repo
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) — The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, an
+- [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) — Keep your coding agent up to date with the latest web best practices
+- [n8n-io/nod](https://github.com/n8n-io/nod) — Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websit
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Chrome DevTools for coding agents
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — Open-source Grok Bot alternative with a virtual machine that bots can use
+- [anthropics/skills](https://github.com/anthropics/skills) — Public repository for Agent Skills
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it
+- [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) — Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a capti
+- [yetone/magpie](https://github.com/yetone/magpie) — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent:
+- [Mesh-LLM/mesh-llm](https://github.com/Mesh-LLM/mesh-llm) — Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat.
+- [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) — Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors
+- [janhq/jan](https://github.com/janhq/jan) — Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
+- [SaladDay/cc-switch-cli](https://github.com/SaladDay/cc-switch-cli) — ⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.
 
 ## aui-unified (9)
 
@@ -114,6 +140,17 @@
 - [hyperium/tonic](https://github.com/hyperium/tonic) — Pure-Rust HTTP/2 gRPC server & client
 - [async-graphql/async-graphql](https://github.com/async-graphql/async-graphql) — High-performance Rust GraphQL server
 
+## rust-apps-ui (8)
+
+- [LoreanXavier/gravecord](https://github.com/LoreanXavier/gravecord) — A native Discord client for Windows, written in Rust on GPUI, without Electron. Early development: a lot works, plenty i
+- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) — Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 
+- [zed-industries/awesome-gpui](https://github.com/zed-industries/awesome-gpui) — Awesome projects, built with or for GPUI!
+- [AZProductions/awesome-egui](https://github.com/AZProductions/awesome-egui) — A collection of egui libraries and programs for inspiration
+- [google-labs-code/design.md](https://github.com/google-labs-code/design.md) — A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structure
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types.
+- [perspective-dev/perspective](https://github.com/perspective-dev/perspective) — A data visualization and analytics component, especially well-suited for large and/or streaming datasets.
+- [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein) — Tiny, Performant & 100% Native client for Discord made in Rust
+
 ## rust-depot (11)
 
 - [rust-lang/crates.io](https://github.com/rust-lang/crates.io) — Rust crates.io registry & sparse index
@@ -127,6 +164,21 @@
 - [rust-lang/rustup](https://github.com/rust-lang/rustup) — Rust toolchain multiplexer
 - [rust-lang/docs.rs](https://github.com/rust-lang/docs.rs) — Rustdoc builder & docs.rs hosting architecture
 - [google/ninja-to-soong](https://github.com/google/ninja-to-soong) — Google Ninja-to-Soong build graph converter
+
+## rust-os-infra (12)
+
+- [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) — The only downloader you need. 下载器的集大成者。
+- [ruvnet/RuView](https://github.com/ruvnet/RuView) — π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection
+- [macro-inc/macro](https://github.com/macro-inc/macro) — Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared
+- [ModernRelay/omnigraph](https://github.com/ModernRelay/omnigraph) — Object-storage native graph database with branching and typed ontology
+- [crmne/zapfast](https://github.com/crmne/zapfast) — ZapFast: a fast, native WhatsApp client in Rust and egui
+- [malisper/pgrust](https://github.com/malisper/pgrust) — Postgres rewritten in Rust, now faster than Postgres and Clickhouse
+- [pola-rs/polars](https://github.com/pola-rs/polars) — Extremely fast Query Engine for DataFrames, written in Rust
+- [t8y2/dbx](https://github.com/t8y2/dbx) — 25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB
+- [juspay/hyperswitch](https://github.com/juspay/hyperswitch) — Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multipl
+- [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) — An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
+- [martin-olivier/airgorah](https://github.com/martin-olivier/airgorah) — A WiFi security auditing software
+- [rustfs/rustfs](https://github.com/rustfs/rustfs) — RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with
 
 ## wasm-js (7)
 
