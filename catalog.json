@@ -1,5 +1,5 @@
 {
-  "count": 168,
+  "count": 170,
   "upstreams": [
     {
       "repo": "gfx-rs/wgpu",
@@ -614,7 +614,7 @@
     {
       "repo": "XiaoYouChR/Ghost-Downloader-3",
       "category": "rust-os-infra",
-      "role": "The only downloader you need. \u4e0b\u8f7d\u5668\u7684\u96c6\u5927\u6210\u8005\u3002"
+      "role": "The only downloader you need. 下载器的集大成者。"
     },
     {
       "repo": "Tracer-Cloud/opensre",
@@ -699,7 +699,7 @@
     {
       "repo": "thedotmack/claude-mem",
       "category": "agent-skills-tools",
-      "role": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it"
+      "role": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it"
     },
     {
       "repo": "Jakeschincariol/instagram-agent-skill",
@@ -709,17 +709,17 @@
     {
       "repo": "yetone/magpie",
       "category": "agent-skills-tools",
-      "role": "Pool every plan you pay for \u2014 Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more \u2014 and use them in any agent:"
+      "role": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent:"
     },
     {
       "repo": "ruvnet/RuView",
       "category": "rust-os-infra",
-      "role": "\u03c0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection"
+      "role": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection"
     },
     {
       "repo": "macro-inc/macro",
       "category": "rust-os-infra",
-      "role": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM \u2014 @-linked together with shared"
+      "role": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared"
     },
     {
       "repo": "ModernRelay/omnigraph",
@@ -769,7 +769,7 @@
     {
       "repo": "SaladDay/cc-switch-cli",
       "category": "agent-skills-tools",
-      "role": "\u2b50\ufe0f A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI."
+      "role": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI."
     },
     {
       "repo": "rustdesk/rustdesk",
@@ -840,6 +840,16 @@
       "repo": "bazelbuild/bazel",
       "category": "cross-build",
       "role": "Hermetic multi-language DAG build system"
+    },
+    {
+      "repo": "pithings/unkernel",
+      "category": "awc-wasm",
+      "role": "Real Linux kernel compiled to WebAssembly (arch/wasm64): boots to a shell in the browser"
+    },
+    {
+      "repo": "pithings/wland",
+      "category": "wayland-compositor",
+      "role": "Wayland compositor in WebAssembly/WebGPU: composites native Wayland apps in the browser (Zig)"
     }
   ]
 }

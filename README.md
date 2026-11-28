@@ -1,6 +1,6 @@
 # Awesome Aphrody Labs
 
-> 168 curated upstreams.
+> 170 curated upstreams.
 
 ## agent-infra (4)
 
@@ -57,7 +57,7 @@
 - [cdisselkoen/llvm-ir](https://github.com/cdisselkoen/llvm-ir) — Pure-Rust LLVM IR parser & data structures
 - [mbasso/awesome-wasm](https://github.com/mbasso/awesome-wasm) — Curated WebAssembly ecosystem catalog
 
-## awc-wasm (8)
+## awc-wasm (9)
 
 - [bytecodealliance/wasm-tools](https://github.com/bytecodealliance/wasm-tools) — Rust WebAssembly binary/text/component tools
 - [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen) — WebAssembly compiler & optimizer infrastructure (wasm-opt)
@@ -67,6 +67,7 @@
 - [WebAssembly/WASI](https://github.com/WebAssembly/WASI) — WebAssembly System Interface (WASI 0.2/0.3)
 - [WebAssembly/wasi-webgpu](https://github.com/WebAssembly/wasi-webgpu) — WASI WebGPU 0.3 RC GPU compute/graphics proposal
 - [vercel-labs/vgpu](https://github.com/vercel-labs/vgpu) — Vercel virtual/native WebGPU exploration
+- [pithings/unkernel](https://github.com/pithings/unkernel) — Real Linux kernel compiled to WebAssembly (arch/wasm64): boots to a shell in the browser
 
 ## cross-build (9)
 
@@ -202,7 +203,7 @@
 - [gpuweb/gpuweb](https://github.com/gpuweb/gpuweb) — Official W3C WebGPU & WGSL specification
 - [whatwg/html](https://github.com/whatwg/html) — Official WHATWG HTML Living Standard
 
-## wayland-compositor (7)
+## wayland-compositor (8)
 
 - [niri-wm/niri](https://github.com/niri-wm/niri) — Scrollable-tiling Wayland compositor in Rust on Smithay
 - [Smithay/smithay](https://github.com/Smithay/smithay) — Rust Wayland compositor toolkit (DRM/KMS, Vulkan/GBM, XWayland)
@@ -211,6 +212,7 @@
 - [ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope) — Micro-compositor for gaming (FSR/HDR/VRR/SteamOS session mode)
 - [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) — Dynamic tiling Wayland compositor & IPC/plugin architecture reference
 - [hyprwm/hyprland-protocols](https://github.com/hyprwm/hyprland-protocols) — Official Hyprland Wayland XML protocol extensions
+- [pithings/wland](https://github.com/pithings/wland) — Wayland compositor in WebAssembly/WebGPU: composites native Wayland apps in the browser (Zig)
 
 ## web-ui (8)
 
